@@ -1,0 +1,237 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032985503621095424",
+    "conversation_id": "2110777364804489719",
+    "created_at": "2026-10-15T16:58:34.000Z",
+    "display_text_range": [
+      0,
+      35
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-15T17:58:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110777364804489719"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "233470915",
+          "start": 3,
+          "username": "719NiNa"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110777364804489719",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1139
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110510120551788646",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @719NiNa: I wanna fuck and smoke"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032985503621095424",
+        "conversation_id": "2110777364804489719",
+        "created_at": "2026-10-15T16:58:34.000Z",
+        "display_text_range": [
+          0,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T17:58:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110777364804489719"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "233470915",
+              "start": 3,
+              "username": "719NiNa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110777364804489719",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1139
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110510120551788646",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @719NiNa: I wanna fuck and smoke"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "233470915",
+        "conversation_id": "2110510120551788646",
+        "created_at": "2026-10-14T23:16:38.000Z",
+        "display_text_range": [
+          0,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T00:16:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110510120551788646"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2110510120551788646",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 157,
+          "impression_count": 86799,
+          "like_count": 5186,
+          "quote_count": 57,
+          "reply_count": 70,
+          "retweet_count": 1139
+        },
+        "reply_settings": "everyone",
+        "text": "I wanna fuck and smoke"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-15T01:01:43.000Z",
+        "description": "雪尘源头@BmieChaoxi7 私信问价 买五送一\n间歇性 叫我墨水和🦭都可以/女♀️/10高中/双相I型/od/🩸🔪/无性恋/超级喜欢互动/全性别友好/文艺逼/同类互fo✧٩(ˊωˋ*)و✧/直fo就🉑 看到了就会回  没有回的请私信/问我匿名问答↓可以获得我的亲手手写回答加海豹画",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 16,
+                "start": 4,
+                "username": "BmieChaoxi7"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jianxiexing",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jianxiexing",
+                "start": 0,
+                "url": "https://t.co/XT84nGbra0"
+              }
+            ]
+          }
+        },
+        "id": "2032985503621095424",
+        "is_identity_verified": false,
+        "location": "超脱于宇宙之外",
+        "most_recent_tweet_id": "2110777364804489719",
+        "name": "间歇性🦭（雪尘贩卖中）",
+        "pinned_tweet_id": "2056767635887681663",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2032985503621095424/1776434207",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109654171800752129/FBpmWs_i_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 299,
+          "following_count": 299,
+          "like_count": 477,
+          "listed_count": 0,
+          "media_count": 135,
+          "tweet_count": 956
+        },
+        "url": "https://t.co/XT84nGbra0",
+        "username": "jianxiexingnb",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-01-03T09:27:45.000Z",
+        "description": "I talk to only followers\n👇👇",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "getmysocial.com/talkmeheree1",
+                "end": 23,
+                "expanded_url": "https://getmysocial.com/talkmeheree1",
+                "start": 0,
+                "url": "https://t.co/wm0ZUPQMbO"
+              }
+            ]
+          }
+        },
+        "id": "233470915",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110773173662650466",
+        "name": "Nina",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/233470915/1791585903",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108690179682689024/OGI2hZGJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 887,
+          "following_count": 5,
+          "like_count": 68,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 42
+        },
+        "url": "https://t.co/wm0ZUPQMbO",
+        "username": "719NiNa",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

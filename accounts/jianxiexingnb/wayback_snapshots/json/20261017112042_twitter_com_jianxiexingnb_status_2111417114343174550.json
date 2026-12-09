@@ -1,0 +1,237 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032985503621095424",
+    "conversation_id": "2111417114343174550",
+    "created_at": "2026-10-17T11:20:42.000Z",
+    "display_text_range": [
+      0,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T12:20:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2111417114343174550"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/AndyouChao/sta…",
+          "end": 39,
+          "expanded_url": "https://twitter.com/AndyouChao/status/2111395953521696863",
+          "start": 16,
+          "url": "https://t.co/ijKTcixF8L"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111417114343174550",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111395953521696863",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "ohno 这是完美自嘲的新号喵 https://t.co/ijKTcixF8L"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032985503621095424",
+        "conversation_id": "2111417114343174550",
+        "created_at": "2026-10-17T11:20:42.000Z",
+        "display_text_range": [
+          0,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T12:20:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111417114343174550"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/AndyouChao/sta…",
+              "end": 39,
+              "expanded_url": "https://twitter.com/AndyouChao/status/2111395953521696863",
+              "start": 16,
+              "url": "https://t.co/ijKTcixF8L"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111417114343174550",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111395953521696863",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "ohno 这是完美自嘲的新号喵 https://t.co/ijKTcixF8L"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2110987255385128961",
+        "conversation_id": "2111395953521696863",
+        "created_at": "2026-10-17T09:56:37.000Z",
+        "display_text_range": [
+          0,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T10:56:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111395953521696863"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2111395953521696863",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 0,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "抽奖的大概明天发或者后天发  太恐怖了 晶哥到处都有 有个默认头像想加你墙内你怕不怕😅麻痹的 到处都有"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-15T01:01:43.000Z",
+        "description": "雪尘贩卖中 私信问价 买五送一 可私信问价喵\n间歇性 叫我墨水和🦭都可以/女♀️/10高中/双相I型/od/🩸🔪/无性恋/超级喜欢互动/全性别友好/文艺逼/同类互fo✧٩(ˊωˋ*)و✧/直fo就🉑 看到了就会回  没有回的请私信/问我匿名问答↓可以获得我的亲手手写回答加海豹画",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jianxiexing",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jianxiexing",
+                "start": 0,
+                "url": "https://t.co/XT84nGbra0"
+              }
+            ]
+          }
+        },
+        "id": "2032985503621095424",
+        "is_identity_verified": false,
+        "location": "超脱于宇宙之外",
+        "most_recent_tweet_id": "2111417114343174550",
+        "name": "间歇性🦭（雪尘贩卖中）",
+        "pinned_tweet_id": "2056767635887681663",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2032985503621095424/1776434207",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109654171800752129/FBpmWs_i_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 313,
+          "following_count": 311,
+          "like_count": 485,
+          "listed_count": 0,
+          "media_count": 134,
+          "tweet_count": 958
+        },
+        "url": "https://t.co/XT84nGbra0",
+        "username": "jianxiexingnb",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-16T06:53:52.000Z",
+        "description": "频道 https://t.co/QonbRlGaam\n本人 @Tuichao3 ✈️\n诚信第一 除了雪尘也有别的卖 可以先问问 不加墙内\n抱歉啊健全，缺爱b是不会改变的",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 39,
+                "start": 30,
+                "username": "Tuichao3"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "t.me/DeliriooceneWo…",
+                "end": 26,
+                "expanded_url": "https://t.me/DeliriooceneWorld",
+                "start": 3,
+                "url": "https://t.co/QonbRlGaam"
+              }
+            ]
+          }
+        },
+        "id": "2110987255385128961",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111395953521696863",
+        "name": "完美selfdeprecation",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2110987255385128961/1792135379",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110987731388248064/nDcmvQn__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8,
+          "following_count": 17,
+          "like_count": 26,
+          "listed_count": 0,
+          "media_count": 3,
+          "tweet_count": 16
+        },
+        "url": "",
+        "username": "AndyouChao",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

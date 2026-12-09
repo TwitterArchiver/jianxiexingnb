@@ -1,0 +1,300 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032985503621095424",
+    "conversation_id": "2109215955431879027",
+    "created_at": "2026-10-11T09:34:05.000Z",
+    "display_text_range": [
+      0,
+      149
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-11T10:34:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109215955431879027"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "2108932201358204929",
+          "start": 3,
+          "username": "haitaicuio7xa"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109215955431879027",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109032600379461847",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @haitaicuio7xa: ♡一一成功加载个人角色主界面&gt;&gt;⁺₊\n叫我脆脆就好\n前世：老公孩子在天堂（或许你们刷到过）\n我很好说话呀，可以找我交友聊天&gt;ᴗoಣ\n猜你想避雷：od割割，梦女，辱追。\n一个乐子一个傻逼一个精神病，现在被msk制裁了，强行从良了。\np1是我的…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2109032577633832960",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUTJ9ImXUAAoLvE.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2109032577629556737",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUTJ9IlWEAEP6Ls.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1061,
+        "media_key": "3_2109032577625411584",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUTJ9IkW0AAfnaE.jpg",
+        "width": 828
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032985503621095424",
+        "conversation_id": "2109215955431879027",
+        "created_at": "2026-10-11T09:34:05.000Z",
+        "display_text_range": [
+          0,
+          149
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T10:34:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109215955431879027"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "2108932201358204929",
+              "start": 3,
+              "username": "haitaicuio7xa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109215955431879027",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109032600379461847",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @haitaicuio7xa: ♡一一成功加载个人角色主界面&gt;&gt;⁺₊\n叫我脆脆就好\n前世：老公孩子在天堂（或许你们刷到过）\n我很好说话呀，可以找我交友聊天&gt;ᴗoಣ\n猜你想避雷：od割割，梦女，辱追。\n一个乐子一个傻逼一个精神病，现在被msk制裁了，强行从良了。\np1是我的…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109032577633832960",
+            "3_2109032577629556737",
+            "3_2109032577625411584"
+          ]
+        },
+        "author_id": "2108932201358204929",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2109032600379461847",
+        "created_at": "2026-10-10T21:25:30.000Z",
+        "display_text_range": [
+          0,
+          158
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T22:25:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109032600379461847"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/HJJudiTbAh",
+              "end": 182,
+              "expanded_url": "https://x.com/haitaicuio7xa/status/2109032600379461847/photo/1",
+              "media_key": "3_2109032577633832960",
+              "start": 159,
+              "url": "https://t.co/HJJudiTbAh"
+            },
+            {
+              "display_url": "pic.x.com/HJJudiTbAh",
+              "end": 182,
+              "expanded_url": "https://x.com/haitaicuio7xa/status/2109032600379461847/photo/1",
+              "media_key": "3_2109032577629556737",
+              "start": 159,
+              "url": "https://t.co/HJJudiTbAh"
+            },
+            {
+              "display_url": "pic.x.com/HJJudiTbAh",
+              "end": 182,
+              "expanded_url": "https://x.com/haitaicuio7xa/status/2109032600379461847/photo/1",
+              "media_key": "3_2109032577625411584",
+              "start": 159,
+              "url": "https://t.co/HJJudiTbAh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109032600379461847",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2109032577633832960"
+          },
+          {
+            "media_key": "3_2109032577629556737"
+          },
+          {
+            "media_key": "3_2109032577625411584"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 14,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "♡一一成功加载个人角色主界面&gt;&gt;⁺₊\n叫我脆脆就好\n前世：老公孩子在天堂（或许你们刷到过）\n我很好说话呀，可以找我交友聊天&gt;ᴗoಣ\n猜你想避雷：od割割，梦女，辱追。\n一个乐子一个傻逼一个精神病，现在被msk制裁了，强行从良了。\np1是我的脸p2有割（打了马赛克怕制裁p3怀念死去的挚爱#餐券#欧滴 https://t.co/HJJudiTbAh"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-15T01:01:43.000Z",
+        "description": "间歇性 叫我墨水和🦭都可以/女♀️/10高中/双相I型/od/🩸🔪/无性恋/超级喜欢互动/全性别友好/文艺逼/同类互fo✧٩(ˊωˋ*)و✧/直fo就🉑 看到了就会回  没有回的请私信/问我匿名问答↓可以获得我的亲手手写回答加海豹画",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jianxiexing",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jianxiexing",
+                "start": 0,
+                "url": "https://t.co/XT84nGbra0"
+              }
+            ]
+          }
+        },
+        "id": "2032985503621095424",
+        "is_identity_verified": false,
+        "location": "超脱于宇宙之外",
+        "most_recent_tweet_id": "2109215955431879027",
+        "name": "间歇性🦭",
+        "pinned_tweet_id": "2056767635887681663",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2032985503621095424/1776434207",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105269369005879297/BnQg7Wya_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 251,
+          "following_count": 257,
+          "like_count": 451,
+          "listed_count": 0,
+          "media_count": 131,
+          "tweet_count": 924
+        },
+        "url": "https://t.co/XT84nGbra0",
+        "username": "jianxiexingnb",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-10T14:48:33.000Z",
+        "description": "17\nod/割割\n门槛52纯绿",
+        "id": "2108932201358204929",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109135649601167657",
+        "name": "海苔脆",
+        "pinned_tweet_id": "2109032600379461847",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2108932201358204929/1791643885",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108932927098601472/di-sCSGT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13,
+          "following_count": 29,
+          "like_count": 1,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 10
+        },
+        "url": "",
+        "username": "haitaicuio7xa",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

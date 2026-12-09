@@ -1,0 +1,242 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032985503621095424",
+    "conversation_id": "2111544866920644908",
+    "created_at": "2026-10-17T19:48:21.000Z",
+    "display_text_range": [
+      0,
+      119
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T20:48:21.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111544866920644908"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1171358492046675968",
+          "start": 3,
+          "username": "XiaoMiDaWang77"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111544866920644908",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 25
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111359735081611350",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @XiaoMiDaWang77: 我勒个豆 不是哥们 我去666 包的兄弟 牛魔 逆天 6 典 孝 急 乐 闹麻了 没毛没毛 臭乐子 我超威 damn 我去兄弟牛逼 坏菜了 我勒个骚缸 我说白了 别搞 孩子你无敌了 我这么说你不炸了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032985503621095424",
+        "conversation_id": "2111544866920644908",
+        "created_at": "2026-10-17T19:48:21.000Z",
+        "display_text_range": [
+          0,
+          119
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T20:48:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111544866920644908"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1171358492046675968",
+              "start": 3,
+              "username": "XiaoMiDaWang77"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111544866920644908",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 25
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111359735081611350",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @XiaoMiDaWang77: 我勒个豆 不是哥们 我去666 包的兄弟 牛魔 逆天 6 典 孝 急 乐 闹麻了 没毛没毛 臭乐子 我超威 damn 我去兄弟牛逼 坏菜了 我勒个骚缸 我说白了 别搞 孩子你无敌了 我这么说你不炸了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1171358492046675968",
+        "conversation_id": "2111359735081611350",
+        "created_at": "2026-10-17T07:32:42.000Z",
+        "display_text_range": [
+          0,
+          99
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T08:32:26.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111359666077016069",
+          "2111359735081611350"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2111359735081611350",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 15,
+          "impression_count": 13189,
+          "like_count": 373,
+          "quote_count": 7,
+          "reply_count": 52,
+          "retweet_count": 25
+        },
+        "reply_settings": "everyone",
+        "text": "我勒个豆 不是哥们 我去666 包的兄弟 牛魔 逆天 6 典 孝 急 乐 闹麻了 没毛没毛 臭乐子 我超威 damn 我去兄弟牛逼 坏菜了 我勒个骚缸 我说白了 别搞 孩子你无敌了 我这么说你不炸了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-15T01:01:43.000Z",
+        "description": "雪尘贩卖中 私信问价 买五送一 可私信问价喵\n间歇性 叫我墨水和🦭都可以/女♀️/10高中/双相I型/od/🩸🔪/无性恋/超级喜欢互动/全性别友好/文艺逼/同类互fo✧٩(ˊωˋ*)و✧/直fo就🉑 看到了就会回  没有回的请私信/问我匿名问答↓可以获得我的亲手手写回答加海豹画",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jianxiexing",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jianxiexing",
+                "start": 0,
+                "url": "https://t.co/XT84nGbra0"
+              }
+            ]
+          }
+        },
+        "id": "2032985503621095424",
+        "is_identity_verified": false,
+        "location": "超脱于宇宙之外",
+        "most_recent_tweet_id": "2111544866920644908",
+        "name": "间歇性🦭（雪尘贩卖中）",
+        "pinned_tweet_id": "2056767635887681663",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2032985503621095424/1776434207",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109654171800752129/FBpmWs_i_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 315,
+          "following_count": 314,
+          "like_count": 497,
+          "listed_count": 0,
+          "media_count": 136,
+          "tweet_count": 968
+        },
+        "url": "https://t.co/XT84nGbra0",
+        "username": "jianxiexingnb",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-09-10T09:43:38.000Z",
+        "description": "小米大王💫号主是傻子 不接置顶\n永念：@mili07190\n日常号：@QuQ168，ngl回复都在这个号\n📪：https://t.co/5SqnuHrWz5",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 19,
+                "username": "mili07190"
+              },
+              {
+                "end": 41,
+                "start": 34,
+                "username": "QuQ168"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/xiaomidawang77",
+                "end": 78,
+                "expanded_url": "https://ngl.link/xiaomidawang77",
+                "start": 55,
+                "url": "https://t.co/5SqnuHrWz5"
+              }
+            ]
+          }
+        },
+        "id": "1171358492046675968",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111524509425844346",
+        "name": "小米",
+        "pinned_tweet_id": "2106441718187114705",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1171358492046675968/1789647774",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100561081370284033/nQHOwUmr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3344,
+          "following_count": 168,
+          "like_count": 5688,
+          "listed_count": 1,
+          "media_count": 62,
+          "tweet_count": 3510
+        },
+        "url": "",
+        "username": "XiaoMiDaWang77",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

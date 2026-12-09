@@ -1,0 +1,282 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2032985503621095424",
+    "conversation_id": "2106857989504385155",
+    "created_at": "2026-10-04T21:24:22.000Z",
+    "display_text_range": [
+      0,
+      98
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-04T22:24:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106857989504385155"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1867839104408596481",
+          "start": 3,
+          "username": "yingduan42028"
+        },
+        {
+          "end": 33,
+          "id": "1573704119516176384",
+          "start": 19,
+          "username": "SnozakiSakura"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106857989504385155",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 91
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106588475126685947",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @yingduan42028: @SnozakiSakura 很多父母都有精神病。 40-60饥饿创伤。60-80代际创伤。 我可以理解他们是精神病 但是我不会原谅这些精神病对我的所作所为。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2032985503621095424",
+        "conversation_id": "2106857989504385155",
+        "created_at": "2026-10-04T21:24:22.000Z",
+        "display_text_range": [
+          0,
+          98
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T22:24:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106857989504385155"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1867839104408596481",
+              "start": 3,
+              "username": "yingduan42028"
+            },
+            {
+              "end": 33,
+              "id": "1573704119516176384",
+              "start": 19,
+              "username": "SnozakiSakura"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106857989504385155",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 91
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106588475126685947",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @yingduan42028: @SnozakiSakura 很多父母都有精神病。 40-60饥饿创伤。60-80代际创伤。 我可以理解他们是精神病 但是我不会原谅这些精神病对我的所作所为。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1867839104408596481",
+        "conversation_id": "2106562191646433340",
+        "created_at": "2026-10-04T03:33:25.000Z",
+        "display_text_range": [
+          15,
+          79
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T04:33:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106588475126685947"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1573704119516176384",
+              "start": 0,
+              "username": "SnozakiSakura"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106588475126685947",
+        "in_reply_to_user_id": "1573704119516176384",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 56,
+          "impression_count": 126111,
+          "like_count": 4077,
+          "quote_count": 5,
+          "reply_count": 5,
+          "retweet_count": 91
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106562191646433340",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@SnozakiSakura 很多父母都有精神病。 40-60饥饿创伤。60-80代际创伤。 我可以理解他们是精神病 但是我不会原谅这些精神病对我的所作所为。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-03-15T01:01:43.000Z",
+        "description": "间歇性 叫我墨水和🦭都可以/女♀️/10高中/双相I型/od/🩸🔪/无性恋/超级喜欢互动/全性别友好/文艺逼/同类互fo✧٩(ˊωˋ*)و✧/直fo就🉑 看到了就会回  没有回的请私信/问我匿名问答↓可以获得我的亲手手写回答加海豹画",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jianxiexing",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jianxiexing",
+                "start": 0,
+                "url": "https://t.co/XT84nGbra0"
+              }
+            ]
+          }
+        },
+        "id": "2032985503621095424",
+        "is_identity_verified": false,
+        "location": "超脱于宇宙之外",
+        "most_recent_tweet_id": "2106857989504385155",
+        "name": "间歇性🦭",
+        "pinned_tweet_id": "2056767635887681663",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2032985503621095424/1776434207",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105269369005879297/BnQg7Wya_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 249,
+          "following_count": 254,
+          "like_count": 444,
+          "listed_count": 0,
+          "media_count": 128,
+          "tweet_count": 913
+        },
+        "url": "https://t.co/XT84nGbra0",
+        "username": "jianxiexingnb",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-12-14T07:49:08.000Z",
+        "description": "企图移民北欧//生病了所以不知道怎么描述，希望生活对我温柔一点。",
+        "id": "1867839104408596481",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2106761818408706390",
+        "name": "猫肉干电池🏳️‍🌈🏳‍⚧",
+        "pinned_tweet_id": "1879370307649339886",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1997856716713762816/HLu1YIAO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 295,
+          "following_count": 91,
+          "like_count": 7014,
+          "listed_count": 0,
+          "media_count": 51,
+          "tweet_count": 1890
+        },
+        "url": "",
+        "username": "yingduan42028",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-09-24T16:01:21.000Z",
+        "description": "私は地雷系女の子です～🌸 | She/Her | 分享段子和有趣的故事 ｜Living today with the hope that tomorrow will be a little better🩷💙| 邮箱 ame@amesaku.cc",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "amesaku.cc",
+                "end": 23,
+                "expanded_url": "http://amesaku.cc",
+                "start": 0,
+                "url": "https://t.co/H1Gt3MUVE5"
+              }
+            ]
+          }
+        },
+        "id": "1573704119516176384",
+        "is_identity_verified": false,
+        "location": "魔女岛",
+        "most_recent_tweet_id": "2106770261915881573",
+        "name": "草莓泡芙🍀",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1573704119516176384/1664107354",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097264541671542784/gDDAaJwQ_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 100956,
+          "following_count": 3127,
+          "like_count": 9067,
+          "listed_count": 205,
+          "media_count": 881,
+          "tweet_count": 6028
+        },
+        "url": "https://t.co/H1Gt3MUVE5",
+        "username": "SnozakiSakura",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
